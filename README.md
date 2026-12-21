@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · java项目25期基于springboot+layui实现的医院**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/21.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/21.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -160,45 +159,45 @@
 <h2>六、功能模块截图</h2>
 <h3>后台管理端</h3>
 <h4>页面-登录</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="页面-登录"></a></p>
+<p><img src="images/01.jpg" alt="页面-登录"></p>
 <h4>页面-管理员</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="页面-管理员"></a></p>
+<p><img src="images/02.jpg" alt="页面-管理员"></p>
 <h4>页面-项目划价</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="页面-项目划价"></a></p>
+<p><img src="images/03.jpg" alt="页面-项目划价"></p>
 <h4>页面-处方划价</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="页面-处方划价"></a></p>
+<p><img src="images/04.jpg" alt="页面-处方划价"></p>
 <h4>页面-门诊患者库</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="页面-门诊患者库"></a></p>
+<p><img src="images/05.jpg" alt="页面-门诊患者库"></p>
 <h4>页面-项目检查</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="页面-项目检查"></a></p>
+<p><img src="images/06.jpg" alt="页面-项目检查"></p>
 <h4>页面-后台首页</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="页面-后台首页"></a></p>
+<p><img src="images/07.jpg" alt="页面-后台首页"></p>
 <h4>页面-用户挂号</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="页面-用户挂号"></a></p>
+<p><img src="images/08.jpg" alt="页面-用户挂号"></p>
 <h4>页面-checkup</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="页面-checkup"></a></p>
+<p><img src="images/09.jpg" alt="页面-checkup"></p>
 <h4>页面-drug</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="页面-drug"></a></p>
+<p><img src="images/10.jpg" alt="页面-drug"></p>
 <h4>页面-item</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="页面-item"></a></p>
+<p><img src="images/11.jpg" alt="页面-item"></p>
 <h4>页面-leave</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="页面-leave"></a></p>
+<p><img src="images/12.jpg" alt="页面-leave"></p>
 <h4>页面-pay</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="页面-pay"></a></p>
+<p><img src="images/13.jpg" alt="页面-pay"></p>
 <h4>页面-pharmacy</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="页面-pharmacy"></a></p>
+<p><img src="images/14.jpg" alt="页面-pharmacy"></p>
 <h4>页面-to首页</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="页面-to首页"></a></p>
+<p><img src="images/15.jpg" alt="页面-to首页"></p>
 <h4>页面-to医生</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/16.jpg" alt="页面-to医生"></a></p>
+<p><img src="images/16.jpg" alt="页面-to医生"></p>
 <h4>页面-toLoadAllRole</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/17.jpg" alt="页面-toLoadAllRole"></a></p>
+<p><img src="images/17.jpg" alt="页面-toLoadAllRole"></p>
 <h4>页面-toLoadAll用户</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/18.jpg" alt="页面-toLoadAll用户"></a></p>
+<p><img src="images/18.jpg" alt="页面-toLoadAll用户"></p>
 <h4>页面-toMenuLeft</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/19.jpg" alt="页面-toMenuLeft"></a></p>
+<p><img src="images/19.jpg" alt="页面-toMenuLeft"></p>
 <h4>页面-toMenuRight</h4>
-<p><a href="https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github" title="查看完整源码"><img src="images/20.jpg" alt="页面-toMenuRight"></a></p>
+<p><img src="images/20.jpg" alt="页面-toMenuRight"></p>
 
 ---
 
@@ -207,9 +206,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | java项目25期基于springboot+layui实现的医院 |
-| 运行截图 | 本文 20 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github](https://geekcode.top/archives/java%E9%A1%B9%E7%9B%AE25%E6%9C%9F%E5%9F%BA%E4%BA%8Espringboot-layui%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%8C%BB%E9%99%A2?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 20 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
